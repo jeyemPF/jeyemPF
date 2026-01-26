@@ -1,1 +1,1 @@
-Merge conflicts are love letters to your co-developer
+Pretty code that doesn’t work is just poetry.
