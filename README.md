@@ -1,1 +1,1 @@
-Pretty code that doesn’t work is just poetry.
+Pretty code that doesn’t work is just poetry
